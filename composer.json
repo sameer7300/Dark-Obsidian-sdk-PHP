@@ -1,0 +1,18 @@
+{
+  "name": "dark-obsidian/sdk",
+  "description": "Official PHP SDK for the Dark Obsidian Business Operating System API",
+  "version": "1.0.0",
+  "type": "library",
+  "keywords": ["dark-obsidian", "business", "inventory", "pos", "crm", "api"],
+  "homepage": "https://darkobsedian.sameergul.com",
+  "license": "MIT",
+  "authors": [{"name": "Dark Obsidian", "email": "darkobsedian@sameergul.com", "homepage": "https://darkobsedian.sameergul.com"}],
+  "require": {"php": ">=8.0", "ext-curl": "*", "ext-json": "*"},
+  "autoload": {"files": ["DarkObsidian.php"]},
+  "minimum-stability": "stable",
+  "support": {
+    "docs": "https://darkobsedian.sameergul.com/docs",
+    "source": "https://github.com/sameer7300/dark-obsidian-sdk-php",
+    "issues": "https://github.com/sameer7300/dark-obsidian-sdk-php/issues"
+  }
+}
